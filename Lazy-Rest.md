@@ -23,17 +23,17 @@ app.listen(8080);
   <tr>
     <td><code>app</code></td>
     <td>Required</td>
-    <td></td>
+    <td>Your [Express](https://www.npmjs.com/package/express) app</td>
   </tr>
   <tr>
     <td><code>db</code></td>
     <td>Optional</td>
-    <td></td>
+    <td>A [Mongoose](https://www.npmjs.com/package/mongoose) connection</td>
   </tr>
   <tr>
     <td><code>passport</code></td>
     <td>Optional</td>
-    <td></td>
+    <td>A [Passport](https://www.npmjs.com/package/passport) instance</td>
   </tr>
 </table>
 
