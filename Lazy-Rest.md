@@ -4,7 +4,7 @@ The main goal of Lazy Rest is to provide all of the heavy lifting out of the box
 ```js
 var express = require('express'),
     app = express(),
-    lazyRest = require('lazy-rest');
+    lazyRest = require('lazy-rest')(app);
 
 app.use('/api', lazyRest.router());
 
