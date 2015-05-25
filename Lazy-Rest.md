@@ -45,3 +45,8 @@ Searches the `./api` directory for javascript files named after valid HTTP metho
 | `options` | `{}`          |  |
 
 #### `auth([opts])`
+| option          | default                    | description |
+|-----------------|----------------------------|-------------|
+| `sessionSecret` | `Super Secret Session Key` |  |
+| `scopes`        | `{ profile: "..." }`       |  |
+| `UserSchema`    | `{}`                       |  |
