@@ -36,4 +36,12 @@ Searches the `./api` directory for javascript files named after valid HTTP metho
 
 #### `db([opts])`
 
+| option    | default       | description |
+|-----------|---------------|-------------|
+| `root`    | `"./db"`      |  |
+| `host`    | `"127.0.0.1"` |  |
+| `db`      | `"lazy-rest"` |  |
+| `port`    | `2701`        |  |
+| `options` | `{}`          |  |
+
 #### `auth([opts])`
