@@ -23,17 +23,17 @@ app.listen(8080);
   <tr>
     <td><code>app</code></td>
     <td>Required</td>
-    <td>Your [Express](https://www.npmjs.com/package/express) app</td>
+    <td>Your <a href="https://www.npmjs.com/package/express">Express</a> app.</td>
   </tr>
   <tr>
     <td><code>db</code></td>
     <td>Optional</td>
-    <td>A [Mongoose](https://www.npmjs.com/package/mongoose) connection</td>
+    <td>A <a href="https://www.npmjs.com/package/mongoose">Mongoose</a> connection for automatic schema to endpoint creation.</td>
   </tr>
   <tr>
     <td><code>passport</code></td>
     <td>Optional</td>
-    <td>A [Passport](https://www.npmjs.com/package/passport) instance</td>
+    <td>A <a href="https://www.npmjs.com/package/passport">Passport</a> instance for using oAuth2 with your API.</td>
   </tr>
 </table>
 
