@@ -21,17 +21,17 @@ app.listen(8080);
     <th>description</th>
   </tr>
   <tr>
-    <td>`app`</td>
+    <td><code>app</code></td>
     <td>Required</td>
     <td></td>
   </tr>
   <tr>
-    <td>`db`</td>
+    <td><code>db</code></td>
     <td>Optional</td>
     <td></td>
   </tr>
   <tr>
-    <td>`passport`</td>
+    <td><code>passport</code></td>
     <td>Optional</td>
     <td></td>
   </tr>
