@@ -10,3 +10,35 @@ app.use('/api', lazyRest.router());
 
 app.listen(8080);
 ```
+
+## API
+
+### `lazy-rest(app, [db, passport])`
+
+<table>
+  <tr>
+    <th colspan="2">argument</th>
+    <th>description</th>
+  </tr>
+  <tr>
+    <td>`app`</td>
+    <td>Required</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>`db`</td>
+    <td>Optional</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>`passport`</td>
+    <td>Optional</td>
+    <td></td>
+  </tr>
+</table>
+
+#### `router([opts])`
+
+#### `db([opts])`
+
+#### `auth([opts])`
